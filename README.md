@@ -1,4 +1,4 @@
-# 1,3,5-Trisubstituted Adamantyl Derivatives - Drug-Likeness Analysis
+# 2,4,8-Trisubstituted Adamantyl Derivatives - Drug-Likeness Analysis
 
 MSc Computational Chemistry Project extended to Cheminformatics.
 
